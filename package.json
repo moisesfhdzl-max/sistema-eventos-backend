@@ -1,0 +1,15 @@
+{
+  "type": "module",
+  "name": "sistema-eventos-backend",
+  "version": "1.0.0",
+  "description": "Backend para sistema de gestión de eventos",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "init-db": "node scripts/initDatabase.js"
+  },
+  "keywords": ["eventos", "backend", "api"],
+  "author": "Tu Nombre",
+  "license": "ISC"
+}
